@@ -37,13 +37,3 @@ fetch("https://jsonplaceholder.typicode.com/todos")
         //   - console.log the data first to see what each todo looks like
         console.log(todos);
     });
-
-
-
-
-
-
-
-
-
-
